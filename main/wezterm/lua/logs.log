@@ -1,0 +1,3 @@
+12:52:16.392  WARN   window::os::wayland::connection > Unable to resolve appearance using xdg-desktop-portal: get_appearance.read_setting: Reading xdg-portal org.freedesktop.appearance color-scheme: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.portal.Desktop was not provided by any .service files
+12:52:39.560  ERROR  window::os::wayland::window     > set_cursor: Cursor not found
+12:52:40.023  WARN   window::os::wayland::keyboard   > Enter { serial: 1275, surface: WlSurface { id: ObjectId(wl_surface@21), version: 4, data: Some(ObjectData { .. }), backend: WeakBackend { inner: WeakInnerBackend { inner: (Weak) } } }, keys: [] }, no known surface
